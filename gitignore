@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+ios/
+android/
+# Obsidian settings (docs/ opened as a vault)
+docs/.obsidian/
+supabase/.temp/
