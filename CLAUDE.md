@@ -23,14 +23,15 @@ One solo developer, learning while building. Rules for the assistant:
 - Admin web (later): Vue.js
 
 ## Repo layout
+Expo SDK 58 template, routes live in src/app/
 ```
 my-shop/
   CLAUDE.md
   docs/                 PRD, ARCHITECTURE, DECISIONS, PROGRESS, TOOLING
   apps/mobile/          Expo app
-    app/(auth)/         login, role select
-    app/(customer)/     customer tabs and screens
-    app/(shop)/         shop tabs and screens
+    src/app/(auth)/         login, role select
+    src/app/(customer)/     customer tabs and screens
+    src/app/(shop)/         shop tabs and screens
     src/components/ui/  glass design system components
     src/lib/            supabase client, helpers
     src/i18n/           en.json, ta.json
