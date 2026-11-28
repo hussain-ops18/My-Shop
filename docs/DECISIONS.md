@@ -22,3 +22,6 @@ Why: package system is a core business feature. Status: Accepted.
 
 ## D-007 · 2026-11-26 · COD first, Razorpay after the core order flow works
 Why: reduce early complexity. Status: Proposed.
+
+## D-009 · 2026-11-28 · Design system packages: Google Fonts (Manrope + Noto Sans Tamil), expo-blur, lucide-react-native
+Why: Manrope and Noto Sans Tamil cover clean English + Tamil typography via expo-font without a native rebuild; expo-blur gives real Android/iOS glassmorphism (with a plain translucent fallback prop for low-end Android); lucide-react-native + react-native-svg replaces deprecated @expo/vector-icons with one crisp SVG icon family. Status: Accepted.
